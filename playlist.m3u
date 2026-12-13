@@ -4,7 +4,7 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197438&exte
 #EXTINF:-1 tvg-name="TRT 1" group-title="Ulusal",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="TRT 2" group-title="Ulusal",TRT 2
-https://tv-trt2.medya.trt.com.tr/master.m3u8
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=196672&extension=ts&play_token=nlEsVtlBA5
 #EXTINF:-1 tvg-name="ATV" group-title="Ulusal",ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 #EXTINF:-1 tvg-name="BEYAZ TV" group-title="Ulusal",BEYAZ TV
@@ -32,7 +32,7 @@ https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
 #EXTINF:-1 tvg-name="KANAL B" group-title="Ulusal",KANAL B
 https://baskentaudiovideo.xyz/LiveApp/streams/mUE22idl26lA1683879097431.m3u8
 #EXTINF:-1 tvg-name="BENGÜTÜRK" group-title="Ulusal",BENGÜTÜRK
-https://ensonhaber-live.ercdn.net/benguturk/benguturk.m3u8
+http://79.76.38.21/yt/tvbenguturk.m3u8
 #EXTINF:-1 tvg-name="AKİT TV" group-title="Haber",AKİT TV
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197233&extension=ts&play_token=5x13V8PrEV
 #EXTINF:-1 tvg-name="TRT HABER" group-title="Haber",TRT HABER
@@ -48,13 +48,13 @@ https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
 #EXTINF:-1 tvg-name="NTV" group-title="Haber",NTV
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:-1 tvg-name="HABERTÜRK" group-title="Haber",HABERTÜRK
-https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv.m3u8
+http://79.76.38.21/yt/haberturktv.m3u8
 #EXTINF:-1 tvg-name="TGRT HABER" group-title="Haber",TGRT HABER
 https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8
 #EXTINF:-1 tvg-name="CNBC-E" group-title="Haber",CNBC-E
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 tvg-name="TV100" group-title="Haber",TV100
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197273&extension=ts&play_token=fIy9sX6ocp
+http://79.76.38.21/yt/tv100.m3u8
 #EXTINF:-1 tvg-name="A HABER" group-title="Haber",A HABER
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197259&extension=ts&play_token=lETzv8vz
 #EXTINF:-1 tvg-name="FLASH HABER" group-title="Haber",FLASH HABER
@@ -167,15 +167,15 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=1471682&ext
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/165462
 #EXTINF:-1 tvg-name="TRT BELGESEL" group-title="Belgesel",TRT BELGESEL
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197441&extension=ts&play_token=2YxNaeWuvv
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Discovery_Science_2017_Logo.png" tvg-name="DISCOVERY" group-title="Belgesel",DISCOVERY
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197435&extension=ts&play_token=mL6NJCd1ow
+#EXTINF:-1 tvg-name="DISCOVERY" group-title="Belgesel",DISCOVERY
+http://79.76.38.21/yt/discovery.m3u8
 #EXTINF:-1 tvg-name="DISCOVERY CHANNEL" group-title="Belgesel",DISCOVERY CHANNEL
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197427&extension=ts&play_token=rXjLa9bDy7
 #EXTINF:-1 tvg-name="INVESTIGATION DISCOVERY" group-title="Belgesel",INVESTIGATION DISCOVERY
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/261
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/National_Geographic_T%C3%BCrkiye_logo.png" tvg-name="NAT GEO" group-title="Belgesel",NAT GEO
+#EXTINF:-1 tvg-name="NAT GEO" group-title="Belgesel",NAT GEO
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197433&extension=ts&play_token=vIAFFKePWW
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/National_Geographic_Wild_logo.svg.png" tvg-name="NAT GEO WILD" group-title="Belgesel",NAT GEO WILD
+#EXTINF:-1 tvg-name="NAT GEO WILD" group-title="Belgesel",NAT GEO WILD
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197432&extension=ts&play_token=EgZySyAGug
 #EXTINF:-1 tvg-name="DMAX" group-title="Belgesel",DMAX
 https://dogus.daioncdn.net/dmax/dmax.m3u8?app=dmax_web
@@ -212,7 +212,7 @@ http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/15020
 #EXTINF:-1 tvg-name="BABY TV" group-title="Çocuk",BABY TV
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197418&extension=ts&play_token=pFntdTqMqE
 #EXTINF:-1 tvg-name="BLOOMBERGHT" group-title="Ekonomi",BLOOMBERGHT
-https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8
+http://193.123.61.120:3000/kanal/bloomberght
 #EXTINF:-1 tvg-name="A PARA" group-title="Ekonomi",A PARA
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197272&extension=ts&play_token=YMedtQj0VQ
 #EXTINF:-1 tvg-id="Ekoturk.tr@SD" tvg-name="EKOTURK" group-title="Ekonomi",EKOTURK
@@ -3079,6 +3079,10 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/245190.mp4
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197270&extension=ts&play_token=kbSCfqIRQ7
 #EXTINF:-1 tvg-name="24 TV" group-title="Diğer",24 TV
 https://turkmedya-live.ercdn.net/tv24/tv24_1080p.m3u8
+#EXTINF:-1 tvg-id="24TV.tr@SD" tvg-name="24 TV (1080p)" group-title="Diğer",24 TV (1080p)
+https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lzifWt4zm0HVbQEHLVUEu7XnZT7u3wGiPlg859U3WNz3o" tvg-name="25 FiLM" group-title="Diğer",25 FiLM
+http://79.76.38.21/yt/25FilmTR.m3u8
 #EXTINF:-1 tvg-name="25.Year.Old.Beauty" group-title="Diğer",25.Year.Old.Beauty
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/260508.mp4
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/2itchen.png" tvg-name="2ITCHEN" group-title="Diğer",2ITCHEN
@@ -3343,9 +3347,9 @@ https://zo392.cdnedge.live/file/avple-images/hls/6215ac26cef8321ac4bf999f/playli
 https://e2fa6.cdnedge.live/file/avple-images/hls/6215ac63cef8321ac4bf99a0/playlist.m3u8
 #EXTINF:-1 tvg-name="3.Anissa Kate" group-title="Diğer",3.Anissa Kate
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/246025.mp4
-#EXTINF:-1 tvg-name="360 TV" group-title="Diğer",360 TV
-http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/16
-#EXTINF:-1 tvg-id="360.tr@SD" tvg-name="360 TV (720p) [Not 24/7]" group-title="Diğer",360 TV (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="360.tr@SD" tvg-name="360 (1080p)" group-title="Diğer",360 (1080p)
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="360.tr@SD" tvg-logo="https://i.imgur.com/agn47sQ.png" tvg-name="360 TV" group-title="Diğer",360 TV
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 #EXTINF:-1 tvg-name="38 KENT TV" group-title="Diğer",38 KENT TV
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51092
@@ -6013,6 +6017,8 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263038.mp4
 https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="After.Party..She Swallowed It" group-title="Diğer",After.Party..She Swallowed It
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/252090.mp4
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/3a7gv0YZ9X6kWk_kfffCq3Gdws5g54JntzV1fSHQomWFDb-1mUuJTiCTX4HxUG9SMjqYyBN4guE" tvg-name="AHABER" group-title="Diğer",AHABER
+http://79.76.38.21/yt/Ahaber.m3u8
 #EXTINF:-1 tvg-name="Aiden.Ashley" group-title="Diğer",Aiden.Ashley
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263151.mp4
 #EXTINF:-1 tvg-name="Aiden.Aspen.Alec.Knight" group-title="Diğer",Aiden.Aspen.Alec.Knight
@@ -6021,6 +6027,8 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262060.mp4
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262551.mp4
 #EXTINF:-1 tvg-name="AJ.Applegate.720p" group-title="Diğer",AJ.Applegate.720p
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263373.mp4
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/0wl6DvD91ByT83wXFOxKeqt6W1vD1MfrEMo1-Gi2gDQIwcPQV8dpy0CKcB33Zm67GYQrz0AR" tvg-name="AKSiYON FiLM" group-title="Diğer",AKSiYON FiLM
+http://79.76.38.21/yt/TurkAksiyonFilmleri.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/KYtpK2QL/logo-7.png" tvg-name="AKSU TV" group-title="Diğer",AKSU TV
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/chunks.m3u8
 #EXTINF:-1 tvg-id="AksuTV.tr@SD" tvg-name="Aksu TV (720p)" group-title="Diğer",Aksu TV (720p)
@@ -6209,6 +6217,8 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/245372.mp4
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262583.mp4
 #EXTINF:-1 tvg-name="Andrea.Anderson.Rocco.Reed" group-title="Diğer",Andrea.Anderson.Rocco.Reed
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262584.mp4
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/6NEH0h3dFrnG36dk8lHHfocRKiz2GqiM0pzd-UeIvj_B-25aGYsB1sUUZodoD9JCgVpRt-hDGUM" tvg-name="ANEWS" group-title="Diğer",ANEWS
+http://79.76.38.21/yt/anewsstv.m3u8
 #EXTINF:-1 tvg-name="Angel.Cummings.Leslie.Foxx" group-title="Diğer",Angel.Cummings.Leslie.Foxx
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262585.mp4
 #EXTINF:-1 tvg-name="Angel.John.West" group-title="Diğer",Angel.John.West
@@ -6237,6 +6247,8 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262593.mp4
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/261110.mp4
 #EXTINF:-1 tvg-name="Angie.Dove.Sascha" group-title="Diğer",Angie.Dove.Sascha
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262594.mp4
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mgv0mC1bviOylGyuUOLveaJhWI1uGCaJ7gpLNAuIFtjcK_H13OsrKDIieTXYPnu7qpovt_peBA" tvg-name="Animal Planet" group-title="Diğer",Animal Planet
+http://79.76.38.21/yt/animalplanet.m3u8
 #EXTINF:-1 tvg-name="Anina.Silk.Diya.Noir" group-title="Diğer",Anina.Silk.Diya.Noir
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263159.mp4
 #EXTINF:-1 tvg-name="Anma.Series.Part.1" group-title="Diğer",Anma.Series.Part.1
@@ -6299,6 +6311,8 @@ https://live.artidijitalmedya.com/artidijital_artworld/artworld/chunks.m3u8
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/123
 #EXTINF:-1 tvg-name="Arwen.Gold.Lita.Phoenix.and.Sofy.Goldfinger.double.anal.DAP.orgy.with.2.guys" group-title="Diğer",Arwen.Gold.Lita.Phoenix.and.Sofy.Goldfinger.double.anal.DAP.orgy.with.2.guys
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263161.mp4
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_vVKzWpm_LEriWFQTewLrMlSp0Et6frUrXP7qagTrpGE" tvg-name="ARZU FiLM" group-title="Diğer",ARZU FiLM
+http://79.76.38.21/yt/arzufilm1964.m3u8
 #EXTINF:-1 tvg-name="Ashley.Abott.Chad.Alva" group-title="Diğer",Ashley.Abott.Chad.Alva
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262076.mp4
 #EXTINF:-1 tvg-name="Ashley.Blue.Trent.Tesoro.Anal" group-title="Diğer",Ashley.Blue.Trent.Tesoro.Anal
@@ -6417,6 +6431,8 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/261141.mp4
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/261142.mp4
 #EXTINF:-1 tvg-name="AsianStreetMeat.Sonthaya.Even.More.Anal.1080p" group-title="Diğer",AsianStreetMeat.Sonthaya.Even.More.Anal.1080p
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/261143.mp4
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/PDEALCyyxr3iZ2OpX4_vl5lQ5-7FaoRvihttV9R_gQcKCF7Q1RR7bGozobj9Ghh6ltkb_t8I" tvg-name="AŞKi Memnu" group-title="Diğer",AŞKi Memnu
+http://79.76.38.21/yt/AskMemnuKanalD.m3u8
 #EXTINF:-1 tvg-name="Aspen.Stevens.Benjamin.Brat.Anal" group-title="Diğer",Aspen.Stevens.Benjamin.Brat.Anal
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262611.mp4
 #EXTINF:-1 tvg-name="ASPOR" group-title="Diğer",ASPOR
@@ -6921,6 +6937,10 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/260520.mp4
 http://cdn.adultiptv.net/bigtits.m3u8
 #EXTINF:-1 tvg-id="BirTV.tr@SD" tvg-name="Bir TV (720p)" group-title="Diğer",Bir TV (720p)
 https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/u544kQaQXmVbU3s6MCxnD-1HKz0wDRrWOHGR3-Mpgliswla3mnOyuAe-_uLDNcNn2e3UDjopUg" tvg-name="BiRGüN TV" group-title="Diğer",BiRGüN TV
+http://79.76.38.21/yt/birguntv.m3u8
+#EXTINF:-1 tvg-logo="http://yt3.ggpht.com/5KLD4QmX3I_Hwc4wrTpdqkcoVdTJfj86ABhRIkEV1ZtJ2jXNGWnqL-CLOjuC3MHM6hQLCgL4" tvg-name="BIZIMEV TV" group-title="Diğer",BIZIMEV TV
+http://79.76.38.21/yt/bizimevtv2000.m3u8
 #EXTINF:-1 tvg-name="Black.Gloves" group-title="Diğer",Black.Gloves
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/260415.mp4
 #EXTINF:-1 tvg-name="BLACKED.1080P" group-title="Diğer",BLACKED.1080P
@@ -7211,6 +7231,8 @@ http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/50959
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Cayton.Caley.Marlie.Moore" group-title="Diğer",Cayton.Caley.Marlie.Moore
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262672.mp4
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/Rh1aC6tWB_CLSqR2gRW8UPXfCsqZE-7m83CPpBNLk8CI6ybTGDNWy7jF7jFGkHIffyUEyF8BW38" tvg-name="CBC-e" group-title="Diğer",CBC-e
+http://79.76.38.21/yt/cnbce.m3u8
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Cbeebies.png" tvg-name="CBEEBIES" group-title="Diğer",CBEEBIES
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197366&extension=ts&play_token=2ycTRFkjb2
 #EXTINF:-1 tvg-name="Cecilia.Lion" group-title="Diğer",Cecilia.Lion
@@ -7313,6 +7335,8 @@ https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/260529.mp4
 #EXTINF:-1 tvg-name="Claudia.Downs.Otto.Bauer" group-title="Diğer",Claudia.Downs.Otto.Bauer
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262692.mp4
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/H6Fh64z_Vb9AYevqCPwgeyRAyd4mye6fqU2HN5Jj1RWtrtK5lbU3B2Nkxc_nJfpN_WpI5_flfBk" tvg-name="CNNTURK" group-title="Diğer",CNNTURK
+http://79.76.38.21/yt/cnnturk.m3u8
 #EXTINF:-1 tvg-name="COCUK SMART" group-title="Diğer",COCUK SMART
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/38394
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Smart_%C3%87ocuk.png" tvg-name="COCUKSMART" group-title="Diğer",COCUKSMART
@@ -7487,6 +7511,8 @@ http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51077
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197416&extension=ts&play_token=hucq7m6UUI
 #EXTINF:-1 tvg-id="DisneyJr.tr@SD" tvg-name="Disney Jr. (1080p) [Geo-blocked]" group-title="Diğer",Disney Jr. (1080p) [Geo-blocked]
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/_7UzbLRUPTG9PwZcMc042TV5TcOt8aPWBGqYfOQ56VlvJyGmog16BCv__H2ChJGcPaLr0fQ54rg" tvg-name="DiYANET COCUK" group-title="Diğer",DiYANET COCUK
+http://79.76.38.21/yt/DiyanetCocuk.m3u8
 #EXTINF:-1 tvg-id="DiyarTV.tr@SD" tvg-name="Diyar TV (720p)" group-title="Diğer",Diyar TV (720p)
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/dizzismart.png" tvg-name="DIZISMART MAX" group-title="Diğer",DIZISMART MAX
@@ -7623,6 +7649,8 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262131.mp4
 http://88.212.7.11/live/test_erox_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/Eroxxx.png" tvg-name="Eroxxx" group-title="Diğer",Eroxxx
 http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/rexQsjRsc5VyhC7DivsOGxuFpbC1lHp6PRvgIYlLC6KYAIxOvTpgO1ZRILx9PDQfY23qvZYMEQ" tvg-name="ERSOY FiLM" group-title="Diğer",ERSOY FiLM
+http://79.76.38.21/yt/ErsoyFilmcilik.m3u8
 #EXTINF:-1 tvg-name="ERT SAH TV" group-title="Diğer",ERT SAH TV
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51079
 #EXTINF:-1 tvg-name="ERZURUM WEB TV" group-title="Diğer",ERZURUM WEB TV
@@ -7649,6 +7677,10 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/260531.mp4
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=196663&extension=ts&play_token=Xly1dUUni8
 #EXTINF:-1 tvg-id="EuroD.tr@SD" tvg-name="Euro D (720p)" group-title="Diğer",Euro D (720p)
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kPFpGM_Ln1zuEZpG4uXXcyvbaadGdlqig7RZnYqVWE_Q" tvg-name="EUROD HD" group-title="Diğer",EUROD HD
+http://79.76.38.21/yt/kanald.m3u8
+#EXTINF:-1 tvg-id="EuroStar.tr@SD" tvg-name="EuroStar (1080p)" group-title="Diğer",EuroStar (1080p)
+https://parsa-tv.ya267961.workers.dev/Euro-Star
 #EXTINF:-1 tvg-name="Eva.Angelina." group-title="Diğer",Eva.Angelina.
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263389.mp4
 #EXTINF:-1 tvg-name="Eva.Ellington.Joey.Ray" group-title="Diğer",Eva.Ellington.Joey.Ray
@@ -7679,6 +7711,8 @@ http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/245375.mp4
 #EXTINF:-1 tvg-name="ExtremeComixxxParody.cd1" group-title="Diğer",ExtremeComixxxParody.cd1
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/245376.mp4
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/jFbStgWNl1hsQlGU2dk8d-e6YlXtzL6d84CIlcDtGvBUY_tw3_bNGKBe75SIgm4yDor2-EkjkQ" tvg-name="Ezel" group-title="Diğer",Ezel
+http://79.76.38.21/yt/ezel.m3u8
 #EXTINF:-1 tvg-name="FA20" group-title="Diğer",FA20
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/246036.mp4
 #EXTINF:-1 tvg-name="Facial" group-title="Diğer",Facial
@@ -7835,6 +7869,8 @@ https://canli.gopsentv.com:3604/stream/play.m3u8
 https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8
 #EXTINF:-1 tvg-name="GRT TV" group-title="Diğer",GRT TV
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51082
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kKB21USxEgVZCcJsgoXGh1qx1DQgSgfn6hz3r-1HDv9dI" tvg-name="GüLŞAH FiLM" group-title="Diğer",GüLŞAH FiLM
+http://79.76.38.21/yt/GulsahFilmOfficial.m3u8
 #EXTINF:-1 tvg-name="GUNEY TV" group-title="Diğer",GUNEY TV
 http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222393
 #EXTINF:-1 tvg-id="GuneydoguTV.tr@SD" tvg-name="Guneydogu TV (720p)" group-title="Diğer",Guneydogu TV (720p)
@@ -8117,6 +8153,8 @@ https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
 https://vdo.digitalbox.xyz:3266/live/kanal34tvlive.m3u8
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/kanal42logo.png" tvg-name="KANAL 42 KONYA SD" group-title="Diğer",KANAL 42 KONYA SD
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=210467&extension=ts&play_token=T5IoaPBPFa
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/M2veFhhzFF_d8hI7xc7Z9CTZic9ucyKI2e_CsD6-q98EtD6BmmBT2VSrLWD9t9FLpc58GVgMGC0" tvg-name="Kanal 5" group-title="Diğer",Kanal 5
+http://79.76.38.21/yt/kanal5tr.m3u8
 #EXTINF:-1 tvg-logo="https://aktifiptv.com/kanal53.png" tvg-name="KANAL 53" group-title="Diğer",KANAL 53
 https://kanal53.ozelip.com:3448/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="KANAL 58" group-title="Diğer",KANAL 58
@@ -8221,6 +8259,8 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262173.mp4
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263224.mp4
 #EXTINF:-1 tvg-logo="https://logo.catvod.com/KIRARI 90 榨干你三次还不罢休的极上无毛女优Ray.png" tvg-name="KIRARI 90 榨干你三次还不罢休的极上无毛女优Ray" group-title="Diğer",KIRARI 90 榨干你三次还不罢休的极上无毛女优Ray
 https://v.didivod.com/20220817/KLe5s3wJ/index.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/m3XEoId2xWCzpccqX0DLG1-aLT_X1WfdTgNDtrm_g7KkQ2YbH1nFnMha0ADH2Tw2wJr1HS6cdMI" tvg-name="KISMETSE OLUR" group-title="Diğer",KISMETSE OLUR
+http://79.76.38.21/yt/KismetseOlurKanalDOFFICIAL.m3u8
 #EXTINF:-1 tvg-name="Kleio.Valentien" group-title="Diğer",Kleio.Valentien
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263225.mp4
 #EXTINF:-1 tvg-id="KocaeliTV.tr@SD" tvg-name="Kocaeli TV (1080p)" group-title="Diğer",Kocaeli TV (1080p)
@@ -8313,6 +8353,8 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197195&exte
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=210468&extension=ts&play_token=LANcD0vQE5
 #EXTINF:-1 tvg-name="Kunyaza" group-title="Diğer",Kunyaza
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263017.mp4
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/tql8fK5S3O4w5ONQcdlOqYkpy_BKAq1wcTt7GilOGf3GpkhdeqIw5f55YI1ZDo_p5_DcoDyB1A" tvg-name="KURTLAR VADiSi PUSU" group-title="Diğer",KURTLAR VADiSi PUSU
+http://79.76.38.21/yt/KurtlarVadisi.m3u8
 #EXTINF:-1 tvg-name="Lace.and.Sex" group-title="Diğer",Lace.and.Sex
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/260461.mp4
 #EXTINF:-1 tvg-name="Lacey.Leveah.Eric.John" group-title="Diğer",Lacey.Leveah.Eric.John
@@ -8733,6 +8775,8 @@ https://nord.ayakkabiparti.lol/mvturk/index.m3u8
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262792.mp4
 #EXTINF:-1 tvg-id="MTurkTV.tr@SD" tvg-name="MTürk TV (1080p)" group-title="Diğer",MTürk TV (1080p)
 https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/epBgDKt7X076kstrFPsFyBPg1qKh1g3t6TC58kMitJvnDUiHd2XGFUuVJz1Ons0YIywZo5v-uQ" tvg-name="MUHTESEM YUZYIL" group-title="Diğer",MUHTESEM YUZYIL
+http://79.76.38.21/yt/muhtesemyuzyilofficial.m3u8
 #EXTINF:-1 tvg-name="mundee.again.sd" group-title="Diğer",mundee.again.sd
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/261156.mp4
 #EXTINF:-1 tvg-name="MyFirstInterracial10" group-title="Diğer",MyFirstInterracial10
@@ -8779,6 +8823,10 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263028.mp4
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263029.mp4
 #EXTINF:-1 tvg-name="Nicole.Knight.&.King.Epicleus.Nicole.Enjoys.Hard.Fucking.1080p" group-title="Diğer",Nicole.Knight.&.King.Epicleus.Nicole.Enjoys.Hard.Fucking.1080p
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263030.mp4
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/jpwZu-wuhCG0NOwFQgtzBt3JO_NBHVjuU9b9qMouvK9pRQ9PPU43kbvvyP2oUkaxhXVwkkFeiA" tvg-name="Nil RTV" group-title="Diğer",Nil RTV
+http://79.76.38.21/yt/Nilradyotv.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/uLs2ZkqijBRkGlO0nSIJJpF_BJZhxdtaVq5lQXDnnwPTS41FekCPAqVz0ZU2RZjfhlvClkw-BQ" tvg-name="NOW HD" group-title="Diğer",NOW HD
+http://79.76.38.21/yt/nowtvturkiye.m3u8
 #EXTINF:-1 tvg-id="NOW.tr@SD" tvg-name="NOW (720p)" group-title="Diğer",NOW (720p)
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 tvg-id="NOWTV.tr@SD" tvg-logo="https://i.imgur.com/5EYjWK7.png" tvg-name="NOW TV" group-title="Diğer",NOW TV
@@ -8809,6 +8857,8 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/252150.mp4
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263411.avi
 #EXTINF:-1 tvg-name="Nyomi.Banxxx.Nyomi.Banxxx.in.Monsters.Of.Meat.Adult.Stunt.1080p" group-title="Diğer",Nyomi.Banxxx.Nyomi.Banxxx.in.Monsters.Of.Meat.Adult.Stunt.1080p
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263244.mp4
+#EXTINF:-1 tvg-id="OBBTV.tr@SD" tvg-name="OBB TV (480p)" group-title="Diğer",OBB TV (480p)
+https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
 #EXTINF:-1 tvg-name="Obscene.Memories.Part.1" group-title="Diğer",Obscene.Memories.Part.1
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/260477.mp4
 #EXTINF:-1 tvg-name="Obscene.Memories.Part.2" group-title="Diğer",Obscene.Memories.Part.2
@@ -9227,6 +9277,8 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/261393.mp4
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/261394.mp4
 #EXTINF:-1 tvg-name="Seduced.by.a.Busty.CougarRichelle.Ryan" group-title="Diğer",Seduced.by.a.Busty.CougarRichelle.Ryan
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/261395.mp4
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nZ3O2m76f5kZZZLC5XKkAgUzq4AaEEuT7UyquE2EVgBw" tvg-name="Seksenler" group-title="Diğer",Seksenler
+http://79.76.38.21/yt/seksenlertrt.m3u8
 #EXTINF:-1 tvg-name="Sensi.Pearl.Otto.Bauer" group-title="Diğer",Sensi.Pearl.Otto.Bauer
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262234.mp4
 #EXTINF:-1 tvg-id="SercemTV.tr@HD" tvg-name="Sercem TV (1080p)" group-title="Diğer",Sercem TV (1080p)
@@ -9269,6 +9321,8 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/252151.mp4
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/252152.mp4
 #EXTINF:-1 tvg-name="She.suck.balls.better than sucking dick" group-title="Diğer",She.suck.balls.better than sucking dick
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/252126.mp4
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/cLKgkpYAa2ebb0i0r0tRIrEwsytAyj9NEq6al0OQuhVh4QoVuClFzF1ODvSigcOpiXCyuo15Ew" tvg-name="SHOW HD" group-title="Diğer",SHOW HD
+http://79.76.38.21/yt/showtv.m3u8
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/emCRLEwSVK.webp" tvg-name="SHOW MAX" group-title="Diğer",SHOW MAX
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/showtv.png" tvg-name="SHOW TURK" group-title="Diğer",SHOW TURK
@@ -9323,6 +9377,8 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/252155.mp4
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/245420.mp4
 #EXTINF:-1 tvg-name="Soo.Jung" group-title="Diğer",Soo.Jung
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/260583.mp4
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/_HznzWrS2cMaKa8Jp_uZhzWt7-25ijH7pZlXq45D9vapjDu5DRsh9uu0vfa2NH2Iayw5yxhaDQ" tvg-name="SOZCU" group-title="Diğer",SOZCU
+http://79.76.38.21/yt/sozcutelevizyonu.m3u8
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/sozcutv.png" tvg-name="SÖZCÜ TV" group-title="Diğer",SÖZCÜ TV
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=540949&extension=ts&play_token=JOFxL2wUlR
 #EXTINF:-1 tvg-id="SozcuTV.tr@SD" tvg-name="Sozcu TV (1080p)" group-title="Diğer",Sozcu TV (1080p)
@@ -9589,6 +9645,8 @@ https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/252133.mp4
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Qx1SzwxJ/37830209-ico.png" tvg-name="TOP POP TV" group-title="Diğer",TOP POP TV
 http://yayin.santraltr.com/hls/toppop.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nBYRoXjoQNw4sFa4F7cmlNjnFSnoG4QEN0w6CqbRg-Gqg" tvg-name="TOPKAPI FiLM" group-title="Diğer",TOPKAPI FiLM
+http://79.76.38.21/yt/TopkapiFilmOfficial.m3u8
 #EXTINF:-1 tvg-name="Torba TV (720p) [Not 24/7]" group-title="Diğer",Torba TV (720p) [Not 24/7]
 https://59cba4d34b678.streamlock.net/canlitv/torbatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Tori.Black" group-title="Diğer",Tori.Black
@@ -9660,13 +9718,13 @@ https://edge1.socialsmart.tv/tv1/bant1/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/tv1kayseri.png" tvg-name="TV 1 KAYSERI" group-title="Diğer",TV 1 KAYSERI
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197171&extension=ts&play_token=wgCB9rueyY
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/TV100_logo.png" tvg-name="TV 100" group-title="Diğer",TV 100
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197237&extension=ts&play_token=8yRJqHBWje
-#EXTINF:-1 tvg-id="24TV.tr@SD" tvg-name="TV 24 (720p)" group-title="Diğer",TV 24 (720p)
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197273&extension=ts&play_token=fIy9sX6ocp
 #EXTINF:-1 tvg-name="TV 264" group-title="Diğer",TV 264
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8?md5=qb_9l3erQIDqZMjbKfALzA&expires=1651666386
 #EXTINF:-1 tvg-id="TV264.tr@SD" tvg-name="TV 264 (1080p)" group-title="Diğer",TV 264 (1080p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TV4.tr@SD" tvg-name="TV 4 (1080p)" group-title="Diğer",TV 4 (1080p)
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
 #EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/logo_139.png?v=3" tvg-name="TV 41" group-title="Diğer",TV 41
 https://live.artidijitalmedya.com/artidijital_tv41/tv41/chunks.m3u8
 #EXTINF:-1 tvg-id="TV41.tr@SD" tvg-name="TV 41 (720p) [Not 24/7]" group-title="Diğer",TV 41 (720p) [Not 24/7]
@@ -9695,9 +9753,7 @@ https://live.duhnet.tv/S2/HLS_LIVE/teve2np/track_4_1000/playlist.m3u8
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/mt_0.m3u8
 #EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_284.png?v=3" tvg-name="TV3" group-title="Diğer",TV3
 https://live.artidijitalmedya.com/artidijital_tv3/tv3/chunks.m3u8
-#EXTINF:-1 tvg-name="TV4" group-title="Diğer",TV4
-https://turkmedya-live.ercdn.net/tv4/tv4_720p.m3u8
-#EXTINF:-1 tvg-id="TV4.tr@SD" tvg-name="TV4 (720p)" group-title="Diğer",TV4 (720p)
+#EXTINF:-1 tvg-id="TV4.tr@SD" tvg-logo="https://i.imgur.com/UpsQsbd.png" tvg-name="TV4" group-title="Diğer",TV4
 https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/tv5.png" tvg-name="TV5" group-title="Diğer",TV5
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=210462&extension=ts&play_token=KSZIvDyc2v
@@ -10161,6 +10217,10 @@ http://mqnzwwau.megasharktv.xyz:80/live/QXJYR5HS/UHD88941/28935.m3u8
 http://mqnzwwau.megasharktv.xyz:80/live/QXJYR5HS/UHD88941/1090306.m3u8
 #EXTINF:-1 tvg-name="XXX| Young Girls 2" group-title="Diğer",XXX| Young Girls 2
 http://mqnzwwau.megasharktv.xyz:80/live/QXJYR5HS/UHD88941/1090313.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/haTDIRamfCjs53RVuK8hHLD4V0z0Y5ZKrf20BEzGvZExlGa9D89RZkeD7Cx_XsbJnPHBC9qTxQ" tvg-name="YAPRAK DöKüMü" group-title="Diğer",YAPRAK DöKüMü
+http://79.76.38.21/yt/YaprakDokumuKanalD.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/f-uSffpGIqYV1DDww_6wa8wtgNvH3ujCNzCeDyk8jpTqvU-aazkDwSg59DolP5kRmyr6gqSs" tvg-name="YEDi NUMARA" group-title="Diğer",YEDi NUMARA
+http://79.76.38.21/yt/YedinumaradizisiTRT.m3u8
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/2Moasp0OCly.png" tvg-name="YENİ KOCAELİ TV" group-title="Diğer",YENİ KOCAELİ TV
 https://edge1.taksimbilisim.com/kocaelitv/bant1/chunks.m3u8
 #EXTINF:-1 tvg-name="yhinganal.hd" group-title="Diğer",yhinganal.hd
