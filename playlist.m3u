@@ -50,7 +50,7 @@ https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:-1 tvg-name="HABERTÜRK" group-title="Haber",HABERTÜRK
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv.m3u8
 #EXTINF:-1 tvg-name="TGRT HABER" group-title="Haber",TGRT HABER
-https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8
+https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8
 #EXTINF:-1 tvg-name="CNBC-E" group-title="Haber",CNBC-E
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/mEP9UzwxoTmVpxHQI4yYvXbpjWtZdfg8aA8XZVriwzoQVXze7nFe3TyfsEvglZIOCQh3LfPRH_8" tvg-name="TV100" group-title="Haber",TV100
@@ -6033,7 +6033,7 @@ http://79.76.38.21/yt/TurkAksiyonFilmleri.m3u8
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/chunks.m3u8
 #EXTINF:-1 tvg-id="AksuTV.tr@SD" tvg-name="Aksu TV (720p)" group-title="Diğer",Aksu TV (720p)
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
-#EXTINF:-1 tvg-id="AlZahraTVTurkic.tr@SD" tvg-name="Al-Zahra TV Turkic (720p) [Not 24/7]" group-title="Diğer",Al-Zahra TV Turkic (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="AlZahraTVTurkic.tr@SD" tvg-name="Al-Zahra TV Turkic (720p)" group-title="Diğer",Al-Zahra TV Turkic (720p)
 https://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Alana.Rains.Cody.Sky" group-title="Diğer",Alana.Rains.Cody.Sky
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262061.mp4
@@ -7319,6 +7319,8 @@ http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/263267.mp4
 http://mqnzwwau.megasharktv.xyz:80/movie/QXJYR5HS/UHD88941/262691.mp4
 #EXTINF:-1 tvg-id="Cine1.tr@SD" tvg-name="Cine 1 (1080p)" group-title="Diğer",Cine 1 (1080p)
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1 tvg-id="Cine5TV.tr@SD" tvg-name="Cine 5 TV (1080p)" group-title="Diğer",Cine 5 TV (1080p)
+https://host.onlineradyotv.net:8081/cine5tv/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png" tvg-name="CİNE5 TV" group-title="Diğer",CİNE5 TV
 https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="City.Hunter" group-title="Diğer",City.Hunter
